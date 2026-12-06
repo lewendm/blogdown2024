@@ -1,9 +1,10 @@
 {{ define "main" }}
 <main class="page-main pa4 {{ .Kind }}" role="main">
   <section class="blog-content mw7 center">
-    {{ $pages := (where .RegularPagesRecursive "Type" "project").ByDate.Reverse }}
+    {{ $pages := where .RegularPagesRecursive "Type" "project" }}
     <ol class="pub-reference-list">
-    {{ range $pages }}
+    {{ range $pages.GroupByDate "2006" "desc" }}
+    {{ range .Pages.ByWeight }}
       {{ $doi := "" }}
       {{ range .Params.links }}
         {{ if eq .name "Publication" }}
@@ -13,6 +14,7 @@
       <li>
         <span>{{ with .Params.author }}{{ . | replaceRE "\\.?$" "." }} {{ end }}({{ .Date.Format "2006" }}). <a href="{{ .RelPermalink }}">{{ .Title | plainify | replaceRE "\\s+" " " }}</a>. {{ with .Params.subtitle }}<em>{{ . }}</em>.{{ end }} {{ with $doi }}<a href="{{ . }}">{{ . }}</a>{{ end }}</span>
       </li>
+    {{ end }}
     {{ end }}
     </ol>
   </section>

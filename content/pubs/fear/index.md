@@ -3,6 +3,7 @@ title: "Fear"
 author: "Mayiwar, L."
 subtitle: "Elgar Encyclopedia of Personality and Individual Differences"
 date: 2026-01-01
+weight: 2
 show_post_date: false
 layout: single
 ---
