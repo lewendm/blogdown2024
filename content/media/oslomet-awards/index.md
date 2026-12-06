@@ -7,7 +7,7 @@ show_post_date: false
 layout: single
 ---
 
-When the email about OsloMet’s 2026 Promising Researcher Award (*Lovende forsker*) landed in my inbox, I thought it was a general announcement. It took me a moment to realise it was meant for me. I’m grateful to the colleagues I get to do this research with.
+Grateful for those who nominated me for the OsloMet’s 2026 Promising Researcher Award (*Lovende forsker*) and all of the brilliant people I get to work with that make the research possible.
 
 I also got the Employee of the Year Award at Oslo Business School (HHS). Apparently I should read my emails a little more carefully. A warm thank you to my colleagues at HHS. This one meant a lot.
 
