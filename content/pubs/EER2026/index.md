@@ -21,6 +21,10 @@ links:
     icon_pack: fa
     name: PDF
     url: pdf/EER2026.pdf
+  - icon: newspaper
+    icon_pack: fa
+    name: OsloMet interview
+    url: https://www.oslomet.no/forskning/forskningsnyheter/er-det-misunnelse-som-styrer-oss-nar-vi-stemmer/
 ---
 
 ## Citation
