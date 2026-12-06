@@ -1,7 +1,7 @@
 ---
 title: "Promising Researcher Award"
 date: 2026-11-19
-excerpt: "When the email from OsloMet arrived, I thought everyone had received it."
+excerpt: ""
 show_author_byline: false
 show_post_date: false
 layout: single

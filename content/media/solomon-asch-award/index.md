@@ -1,13 +1,13 @@
 ---
-title: "Solomon Asch Award"
+title: "Solomon Asch Early Career Researcher Award"
 date: 2026-09-19
 show_post_date: false
 show_author_byline: false
-excerpt: "A paper about the risks we take for ourselves and for others received the 2026 Solomon Asch Award."
+excerpt: ""
 layout: single
 ---
 
-In September 2026, my paper on how professionals make risky decisions for themselves and for others received the Solomon Asch Award. The editorial board of *Social Psychological Bulletin* selects a paper published the previous year by an early-career researcher. I’m grateful to the editors for choosing mine.
+My most rejected paper packed with null findings received the Solomon Asch Award. I’m grateful to the editors of *Social Psychological Bulletin*.
 
 The award was announced at the Polish Social Psychological Society’s annual meeting in Warsaw, held September 17–19. The society also put together a short, accessible summary of the four experiments in the paper.
 
