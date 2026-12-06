@@ -1,7 +1,7 @@
 ---
 ## Configure sidebar content in narrow column
 author: "Lewend Mayiwar"
-role: "Professor of Organizational Behavior"
+role: "Judgment and decision making, emotions, and open science"
 avatar_shape: circle
 show_social_links: true
 audio_link_label: ""

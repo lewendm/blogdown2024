@@ -32,8 +32,8 @@ enableEmoji = true
   orgName = "Mayiwar. L"
   orgLocal = ""
   description = "Post-Doctoral Fellow in Behavioral Economics & Associate Professor in Organizational Behavior."
-  favicon = "/img/avatar.ico"
-  logo = "/img/avatar.ico"
+  favicon = "/img/lewend-profile.png"
+  logo = "/img/lewend-profile.png"
   mainSections = ["blog", "project", "talk"]
   navallcaps = true
   # show/hide social icons in site header & footer
