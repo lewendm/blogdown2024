@@ -16,6 +16,8 @@ intro: |
 
   At OsloMet, I teach [Decision Making Processes in Organizations](https://student.oslomet.no/en/studier/-/studieinfo/emne/%C3%98AADM3700/2026/H%C3%98ST), an English-taught bachelor course, and [Quantitative Research Methods](https://student.oslomet.no/en/studier/-/studieinfo/emne/%C3%98AMET2100/2026/H%C3%98ST), a Norwegian-taught bachelor course.
 
+  I serve on the board of the [Norwegian Consumer Council (Forbrukerrådet)](https://www.forbrukerradet.no/forside/om-oss/styret/), which oversees the Council’s consumer policy and administration.
+
   You can find my [publications and ongoing funded projects](/research/) on the research page.
 
 show_outro: false
